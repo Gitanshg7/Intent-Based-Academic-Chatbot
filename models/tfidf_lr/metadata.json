@@ -1,0 +1,300 @@
+{
+  "pipeline_type": "tfidf_lr",
+  "pipeline_name": "TF-IDF + Logistic Regression",
+  "metrics": {
+    "accuracy": 0.8424,
+    "precision_macro": 0.8917,
+    "recall_macro": 0.8398,
+    "f1_macro": 0.8526,
+    "confusion_matrix": [
+      [
+        14,
+        1,
+        2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        19,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        14,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        13,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        14,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        24,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        14,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        15,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        14,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        14
+      ]
+    ],
+    "per_class": {
+      "admission": {
+        "precision": 1.0,
+        "recall": 0.7778,
+        "f1_score": 0.875,
+        "support": 18
+      },
+      "course_info": {
+        "precision": 0.9048,
+        "recall": 0.95,
+        "f1_score": 0.9268,
+        "support": 20
+      },
+      "exam_schedule": {
+        "precision": 0.7778,
+        "recall": 0.8235,
+        "f1_score": 0.8,
+        "support": 17
+      },
+      "farewell": {
+        "precision": 1.0,
+        "recall": 0.619,
+        "f1_score": 0.7647,
+        "support": 21
+      },
+      "fee_structure": {
+        "precision": 0.7778,
+        "recall": 0.8235,
+        "f1_score": 0.8,
+        "support": 17
+      },
+      "greeting": {
+        "precision": 0.5854,
+        "recall": 1.0,
+        "f1_score": 0.7385,
+        "support": 24
+      },
+      "hostel": {
+        "precision": 0.9333,
+        "recall": 0.8235,
+        "f1_score": 0.875,
+        "support": 17
+      },
+      "library": {
+        "precision": 0.9375,
+        "recall": 0.8824,
+        "f1_score": 0.9091,
+        "support": 17
+      },
+      "placement": {
+        "precision": 1.0,
+        "recall": 0.8235,
+        "f1_score": 0.9032,
+        "support": 17
+      },
+      "scholarship": {
+        "precision": 1.0,
+        "recall": 0.875,
+        "f1_score": 0.9333,
+        "support": 16
+      }
+    },
+    "classification_report_text": "               precision    recall  f1-score   support\n\n    admission       1.00      0.78      0.88        18\n  course_info       0.90      0.95      0.93        20\nexam_schedule       0.78      0.82      0.80        17\n     farewell       1.00      0.62      0.76        21\nfee_structure       0.78      0.82      0.80        17\n     greeting       0.59      1.00      0.74        24\n       hostel       0.93      0.82      0.88        17\n      library       0.94      0.88      0.91        17\n    placement       1.00      0.82      0.90        17\n  scholarship       1.00      0.88      0.93        16\n\n     accuracy                           0.84       184\n    macro avg       0.89      0.84      0.85       184\n weighted avg       0.88      0.84      0.85       184\n",
+    "training_time_seconds": 1.5201,
+    "inference_latency_ms": 0.8795,
+    "per_sample_latency_ms": 0.0176,
+    "cv_results": {
+      "cv_folds": 5,
+      "accuracy_mean": 0.8381,
+      "accuracy_std": 0.0208,
+      "f1_macro_mean": 0.8422,
+      "f1_macro_std": 0.0245,
+      "precision_macro_mean": 0.8783,
+      "recall_macro_mean": 0.8336,
+      "fold_scores": {
+        "accuracy": [
+          0.8503,
+          0.8639,
+          0.8027,
+          0.8435,
+          0.8299
+        ],
+        "f1_macro": [
+          0.8567,
+          0.8686,
+          0.7972,
+          0.8504,
+          0.8383
+        ]
+      }
+    },
+    "model_size_mb": 0.5291
+  },
+  "config": {
+    "name": "TF-IDF + Logistic Regression",
+    "vectorizer": "tfidf",
+    "classifier": "logistic_regression",
+    "tfidf_params": {
+      "max_features": 5000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": true
+    },
+    "classifier_params": {
+      "C": 1.0,
+      "max_iter": 1000,
+      "solver": "lbfgs",
+      "multi_class": "multinomial"
+    }
+  },
+  "preprocessing_config": {
+    "lowercase": true,
+    "remove_punctuation": true,
+    "remove_stopwords": true,
+    "lemmatize": true,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "spell_correction": false,
+    "noise_filtering": true,
+    "max_input_length": 512
+  },
+  "dataset_stats": {
+    "total_examples": 919,
+    "num_intents": 10,
+    "intent_names": [
+      "admission",
+      "course_info",
+      "exam_schedule",
+      "farewell",
+      "fee_structure",
+      "greeting",
+      "hostel",
+      "library",
+      "placement",
+      "scholarship"
+    ],
+    "intent_distribution": {
+      "admission": 89,
+      "course_info": 100,
+      "exam_schedule": 85,
+      "farewell": 103,
+      "fee_structure": 88,
+      "greeting": 118,
+      "hostel": 85,
+      "library": 84,
+      "placement": 85,
+      "scholarship": 82
+    },
+    "avg_text_length": 4.335146898803047,
+    "min_text_length": 1,
+    "max_text_length": 17,
+    "median_text_length": 4.0
+  },
+  "label_names": [
+    "admission",
+    "course_info",
+    "exam_schedule",
+    "farewell",
+    "fee_structure",
+    "greeting",
+    "hostel",
+    "library",
+    "placement",
+    "scholarship"
+  ]
+}

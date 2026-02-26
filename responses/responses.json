@@ -1,0 +1,144 @@
+{
+    "intents": {
+        "greeting": {
+            "responses": [
+                "Hello! Welcome to the Academic Chatbot. How can I assist you today?",
+                "Hi there! I'm here to help with your academic queries. What do you need?",
+                "Hey! Welcome! Feel free to ask me anything about the university.",
+                "Greetings! I'm your academic assistant. How may I help you?",
+                "Hello! Good to see you. What academic information do you need today?"
+            ],
+            "templates": [
+                "Welcome to {university}! How can I help you today?",
+                "Hello! I'm the {university} academic assistant. Ask me anything!"
+            ]
+        },
+        "course_info": {
+            "responses": [
+                "We offer a wide range of undergraduate and postgraduate courses including BTech, BCA, MBA, MCA, and more. Would you like details about a specific program?",
+                "Our course catalog includes programs in Engineering, Management, Sciences, and Humanities. Which area interests you?",
+                "We have both regular and specialized courses. Popular programs include BTech CSE, BTech AI/ML, BCA, and MBA. What would you like to know more about?",
+                "Our curriculum is regularly updated to match industry standards. We offer core courses, electives, and lab-based learning. Need details on a specific course?",
+                "The university offers 50+ programs across 10 departments. Let me know which program you'd like detailed information about."
+            ],
+            "templates": [
+                "For {semester}, the available courses include core subjects and {elective_count} electives. Would you like the complete list?",
+                "The {course_name} course is a {credits}-credit course offered in {semester}. It covers topics including {topics}."
+            ]
+        },
+        "admission": {
+            "responses": [
+                "Admissions for the academic year 2026-27 are now open! You can apply online through our portal. The process includes registration, document submission, entrance test, and counseling.",
+                "To apply for admission, visit our website, fill the application form, upload required documents, and pay the application fee. The last date is {date}.",
+                "The admission process involves: 1) Online registration, 2) Document verification, 3) Entrance exam/merit evaluation, 4) Counseling, 5) Fee payment and confirmation.",
+                "Eligibility varies by program. For BTech: 60% in 12th with PCM. For MBA: Graduation with 50%. Check our website for program-specific requirements.",
+                "You can apply through multiple modes: online portal, in-person at the admission office, or through designated counseling centers."
+            ],
+            "templates": [
+                "The admission deadline for {program} is {date}. Make sure to submit all required documents before the deadline.",
+                "For {program}, the eligibility criteria include: minimum {percentage}% in qualifying examination."
+            ]
+        },
+        "fee_structure": {
+            "responses": [
+                "The fee structure varies by program. BTech: approximately {fee_amount} per semester. MBA: approximately ₹90,000 per semester. This includes tuition, lab fees, and examination fees.",
+                "Our fee structure is competitive and transparent. It includes tuition fee, development fee, lab fee, and exam fee. Installment options are available.",
+                "Fee payment can be made online through our portal, via bank transfer, or demand draft. The deadline for the current semester is {date}.",
+                "The complete fee breakdown includes: Tuition Fee, Lab Fee, Library Fee, Development Fee, Exam Fee, and Student Activity Fee. No hidden charges.",
+                "We offer installment payment plans where you can pay the semester fee in 2-3 installments. Education loan assistance is also available."
+            ],
+            "templates": [
+                "The fee for {program} is {fee_amount} per semester for the {academic_year} session.",
+                "The fee deadline for the current semester is {date}. Late payment will incur a penalty of ₹500 per week."
+            ]
+        },
+        "scholarship": {
+            "responses": [
+                "We offer multiple scholarship programs: Merit-based (top 10%), Need-based, Sports excellence, and Government scholarships (NSP, State scholarships).",
+                "Scholarship applications are open! Merit scholarships cover up to 100% tuition fee for students with 90%+ in qualifying exams.",
+                "To apply for scholarships, fill the scholarship form on our portal, upload income certificate and academic records. Deadline: {date}.",
+                "Available scholarships: 1) University Merit Award, 2) Financial Need Grant, 3) Sports Excellence Award, 4) Research Innovation Scholarship, 5) Government schemes.",
+                "We help students apply for various government scholarships through the National Scholarship Portal. Our scholarship cell provides complete guidance."
+            ],
+            "templates": [
+                "For the {scholarship_name} scholarship, the eligibility criteria is: minimum {percentage}% marks and family income below ₹{income_limit} per annum.",
+                "The scholarship application deadline is {date}. Apply through the {portal_name} portal."
+            ]
+        },
+        "exam_schedule": {
+            "responses": [
+                "The end-semester examination schedule is usually released 3 weeks before exams. You can check the date sheet on the university website or notice board.",
+                "Current semester exams are scheduled to begin on {date}. The complete timetable with subject-wise dates is available on the exam portal.",
+                "Exams are conducted in two phases: Internal assessments (mid-semester) and External examinations (end-semester). Practicals are usually held before theory exams.",
+                "The exam schedule includes: CIA-1 (Week 6), CIA-2 (Week 12), and End Semester (Week 16). Practical exams are typically one week before theory exams.",
+                "To check your exam schedule, log in to the student portal and navigate to the Examinations section. Admit cards are available 1 week before exams."
+            ],
+            "templates": [
+                "The {exam_type} examination for {semester} is scheduled from {start_date} to {end_date}.",
+                "Your next exam is {subject} on {date} at {time} in {venue}."
+            ]
+        },
+        "library": {
+            "responses": [
+                "The central library is open Monday-Saturday, 8 AM to 10 PM, and Sundays 9 AM to 5 PM. You can borrow up to 5 books at a time with a valid library card.",
+                "We provide access to digital resources including IEEE, Springer, JSTOR, ScienceDirect, and ACM Digital Library. Access through the library portal using your student credentials.",
+                "To get a library card, visit the library desk with your student ID. Registration is free for enrolled students. You can borrow books for up to 14 days.",
+                "Library facilities include: Reading room, Digital library, Discussion rooms (bookable), Printing/scanning, and a Book bank for competitive exams.",
+                "Our library has over 50,000 books, 200+ journal subscriptions, and access to 15+ international databases. The online catalog is searchable through our OPAC system."
+            ],
+            "templates": [
+                "The library will be open during {holiday_name} from {opening_time} to {closing_time}.",
+                "The book '{book_title}' is available in the {section} section, Shelf {shelf_number}."
+            ]
+        },
+        "hostel": {
+            "responses": [
+                "We have separate hostels for boys and girls with comfortable accommodation. Room types include single, double, and triple sharing with attached/common washroom options.",
+                "Hostel fee includes accommodation, mess (3 meals + snacks), Wi-Fi, laundry, and 24/7 security. Current fee: {fee_amount} per semester for double sharing.",
+                "To apply for hostel, fill the hostel application form online after securing admission. Allocation is based on first-come-first-served and distance from campus.",
+                "Hostel facilities include: Furnished rooms, mess hall, laundry, gym, common room with TV, indoor games, Wi-Fi, 24/7 water and power backup.",
+                "Hostel rules include: Entry by 9 PM on weekdays, gate pass for outings, no alcohol/smoking, ragging-free zone, visitor hours 4-6 PM."
+            ],
+            "templates": [
+                "The hostel fee for {room_type} room is {fee_amount} per semester, including mess charges of ₹{mess_fee} per month.",
+                "Hostel registration for {semester} opens on {date}. Apply early as seats fill up quickly."
+            ]
+        },
+        "placement": {
+            "responses": [
+                "Our placement record is excellent! Last year, 92% of eligible students were placed with an average package of 6.5 LPA and highest package of 24 LPA.",
+                "Top recruiters include TCS, Infosys, Wipro, Cognizant, Amazon, Microsoft, Google, Deloitte, and 100+ other companies that visit our campus annually.",
+                "The placement process includes: Pre-placement training (aptitude, coding, soft skills), company presentations, online tests, group discussions, and interviews.",
+                "Placement registration starts in the 7th semester. Maintain minimum 60% CGPA with no active backlogs to be eligible. Register through the placement portal.",
+                "We also support students interested in higher studies with GRE/GATE/CAT preparation resources and recommendation letters from faculty."
+            ],
+            "templates": [
+                "In {year}, {placed_count} students were placed with packages ranging from {min_package} to {max_package} LPA.",
+                "The next placement drive by {company_name} is scheduled for {date}. Eligible branches: {branches}."
+            ]
+        },
+        "farewell": {
+            "responses": [
+                "Goodbye! Feel free to come back anytime you have more questions. Have a great day!",
+                "Thanks for chatting! I hope I was helpful. See you next time!",
+                "Bye! Don't hesitate to reach out again if you need more information. Take care!",
+                "It was nice helping you! Good luck with your academic journey. Goodbye!",
+                "See you later! Remember, I'm always here to help. Have a wonderful day!"
+            ],
+            "templates": [
+                "Goodbye! Good luck with your {semester} exams!",
+                "Thanks for using the {university} chatbot. See you soon!"
+            ]
+        },
+        "unknown": {
+            "responses": [
+                "I'm sorry, I didn't quite understand that. Could you please rephrase your question?",
+                "I'm not sure I can help with that. I can assist with courses, admissions, fees, scholarships, exams, library, hostel, and placements.",
+                "That's a bit outside my expertise. Could you ask about something academic like courses, admissions, or exams?",
+                "I didn't catch that. Try asking about specific topics like course info, admission process, fee structure, or placement details.",
+                "Hmm, I'm not confident about that topic. Please try asking about our academic services and I'll do my best to help!"
+            ],
+            "templates": []
+        }
+    }
+}

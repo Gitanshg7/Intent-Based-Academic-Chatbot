@@ -1,0 +1,6 @@
+{"timestamp": "2026-02-26T16:18:15.660161+00:00", "level": "INFO", "logger": "intent_chatbot", "message": "Starting training for pipeline: tfidf_lr", "module": "train", "function": "main", "line": 76}
+{"timestamp": "2026-02-26T16:24:42.527260+00:00", "level": "INFO", "logger": "intent_chatbot", "message": "Starting training for pipeline: tfidf_lr", "module": "train", "function": "main", "line": 76}
+{"timestamp": "2026-02-26T16:25:46.375210+00:00", "level": "INFO", "logger": "intent_chatbot", "message": "Starting training for pipeline: tfidf_lr", "module": "train", "function": "main", "line": 76}
+{"timestamp": "2026-02-26T16:26:58.761881+00:00", "level": "INFO", "logger": "intent_chatbot", "message": "Starting training for pipeline: tfidf_svm", "module": "train", "function": "main", "line": 76}
+{"timestamp": "2026-02-26T16:29:51.764350+00:00", "level": "INFO", "logger": "intent_chatbot", "message": "Starting training for pipeline: tfidf_lr", "module": "train", "function": "main", "line": 76}
+{"timestamp": "2026-02-26T16:43:56.349431+00:00", "level": "INFO", "logger": "intent_chatbot", "message": "Starting training for pipeline: tfidf_lr", "module": "train", "function": "main", "line": 76}

@@ -1,0 +1,4 @@
+{"timestamp": "2026-02-26T16:30:11.845365+00:00", "level": "INFO", "logger": "src.predictor", "message": "Predictor initialized with tfidf_lr pipeline from models/tfidf_lr", "module": "predictor", "function": "__init__", "line": 79}
+{"timestamp": "2026-02-26T16:30:24.766154+00:00", "level": "INFO", "logger": "src.predictor", "message": "Predictor initialized with tfidf_lr pipeline from models/tfidf_lr", "module": "predictor", "function": "__init__", "line": 79}
+{"timestamp": "2026-02-26T16:44:11.474343+00:00", "level": "INFO", "logger": "src.predictor", "message": "Predictor initialized with tfidf_lr pipeline from models/tfidf_lr", "module": "predictor", "function": "__init__", "line": 79}
+{"timestamp": "2026-02-26T16:44:22.668062+00:00", "level": "INFO", "logger": "src.predictor", "message": "Predictor initialized with tfidf_svm pipeline from models/tfidf_svm", "module": "predictor", "function": "__init__", "line": 79}
